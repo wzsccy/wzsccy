@@ -11,16 +11,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/wzsccy">
-    <img src="https://img.shields.io/badge/GitHub-wzsccy-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="mailto:scm25253@gmail.com">
-    <img src="https://img.shields.io/badge/Email-scm25253%40gmail.com-2ea44f?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://github.com/wzsccy/personal-web">
-    <img src="https://img.shields.io/badge/Portfolio-Personal%20Web-0d1117?style=for-the-badge&logo=googlechrome&logoColor=4ade80" alt="Portfolio" />
-  </a>
-  <img src="https://img.shields.io/badge/Location-Hefei%2C%20China-161b22?style=for-the-badge&logo=googlemaps&logoColor=4ade80" alt="Location" />
+  <a href="https://github.com/wzsccy"><img src="./assets/badges/github.svg" alt="GitHub - @wzsccy" height="58" /></a>&nbsp;
+  <a href="mailto:scm25253@gmail.com"><img src="./assets/badges/email.svg" alt="Email - scm25253@gmail.com" height="58" /></a>&nbsp;
+  <a href="https://github.com/wzsccy/personal-web"><img src="./assets/badges/portfolio.svg" alt="Portfolio - Personal Web" height="58" /></a>&nbsp;
+  <img src="./assets/badges/location.svg" alt="Location - Hefei, China" height="58" />
 </p>
 
 ---

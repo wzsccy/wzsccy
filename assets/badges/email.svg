@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="236" height="58" viewBox="0 0 236 58" role="img" aria-label="02 // EMAIL scm25253@gmail.com">
+  <defs>
+    <linearGradient id="email-bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#081918" />
+      <stop offset="100%" stop-color="#050b0b" />
+    </linearGradient>
+
+    <linearGradient id="email-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.95" />
+      <stop offset="45%" stop-color="#115e59" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0.85" />
+    </linearGradient>
+
+    <linearGradient id="email-sweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0" />
+      <stop offset="50%" stop-color="#ccfbf1" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0" />
+    </linearGradient>
+
+    <radialGradient id="email-icon-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0" />
+    </radialGradient>
+
+    <pattern id="email-scanlines" width="4" height="3" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="4" y2="0" stroke="#000000" stroke-width="1" stroke-opacity="0.32" />
+    </pattern>
+
+    <filter id="email-glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="1.8" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <clipPath id="email-clip">
+      <polygon points="11,2 234,2 234,47 225,56 2,56 2,11" />
+    </clipPath>
+  </defs>
+
+  <!-- Main chamfered HUD chassis -->
+  <polygon points="10,1 235,1 235,48 226,57 1,57 1,10" fill="url(#email-bg)" stroke="url(#email-border)" stroke-width="1.25" />
+
+  <!-- Subtle inner grid / scanlines & sweep beam -->
+  <g clip-path="url(#email-clip)">
+    <rect x="0" y="0" width="236" height="58" fill="url(#email-scanlines)" />
+
+    <!-- Top highlight hairline -->
+    <line x1="11" y1="2.5" x2="234" y2="2.5" stroke="#2dd4bf" stroke-opacity="0.28" stroke-width="1" />
+
+    <!-- Animated diagonal laser sheen -->
+    <g opacity="0.9">
+      <rect x="-80" y="-10" width="56" height="78" fill="url(#email-sweep)" transform="skewX(-22)">
+        <animate attributeName="x" from="-80" to="316" dur="4.2s" begin="0.65s" repeatCount="indefinite" />
+      </rect>
+    </g>
+
+    <!-- Bottom neon accent bar -->
+    <rect x="12" y="54.5" width="36" height="2" rx="1" fill="#2dd4bf" opacity="0.85" />
+    <rect x="52" y="54.5" width="10" height="2" rx="1" fill="#2dd4bf" opacity="0.35" />
+  </g>
+
+  <!-- Corner HUD brackets -->
+  <path d="M1 10 L10 1 L25 1" fill="none" stroke="#2dd4bf" stroke-width="1.6" stroke-linecap="round" />
+  <path d="M235 48 L226 57 L211 57" fill="none" stroke="#2dd4bf" stroke-width="1.6" stroke-linecap="round" />
+
+  <!-- Left icon bay -->
+  <rect x="12" y="11" width="36" height="36" rx="7" fill="#040a07" stroke="#2dd4bf" stroke-opacity="0.38" stroke-width="1" />
+  <circle cx="30.0" cy="29.0" r="16" fill="url(#email-icon-glow)" />
+  <g transform="translate(19, 18) scale(0.92)" filter="url(#email-glow)">
+    
+          <!-- Mail Envelope -->
+          <rect x="2.5" y="4.5" width="19" height="15" rx="2.2" fill="none" stroke="#2dd4bf" stroke-width="1.9" />
+          <path d="M3.5 6.2 L12 13.1 L20.5 6.2" fill="none" stroke="#2dd4bf" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M3.8 18.2 L9.2 12.8 M20.2 18.2 L14.8 12.8" fill="none" stroke="#2dd4bf" stroke-width="1.4" stroke-linecap="round" opacity="0.55" />
+        
+  </g>
+
+  <!-- Pulsing status LED top-right -->
+  <circle cx="223" cy="13" r="2.4" fill="#2dd4bf" opacity="0.35">
+    <animate attributeName="r" values="2.2;6.2;2.2" dur="2.6s" begin="0.4s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0.55;0;0.55" dur="2.6s" begin="0.4s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="223" cy="13" r="2.3" fill="#2dd4bf" filter="url(#email-glow)">
+    <animate attributeName="opacity" values="1;0.45;1" dur="2.6s" begin="0.4s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- HUD Channel Tag -->
+  <text x="58" y="22" fill="#2dd4bf" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="9.5" font-weight="700" letter-spacing="1.1" opacity="0.88">02 // EMAIL</text>
+
+  <!-- Main Value Text -->
+  <text x="58" y="41" fill="#f0fdf4" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="13.5" font-weight="700" letter-spacing="0.2">scm25253@gmail.com</text>
+</svg>
