@@ -1,70 +1,73 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="382" height="76" viewBox="0 0 382 76" role="img" aria-label="LOCATION Hefei, China">
   <defs>
-    <!-- Deep midnight silk velvet background -->
+    <!-- Deep obsidian-midnight velvet fill -->
     <linearGradient id="location-bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#141824" />
-      <stop offset="55%" stop-color="#0f131d" />
-      <stop offset="100%" stop-color="#0c1018" />
+      <stop offset="0%" stop-color="#131822" />
+      <stop offset="55%" stop-color="#0e121b" />
+      <stop offset="100%" stop-color="#0b0e15" />
     </linearGradient>
 
-    <!-- Luxury metallic pearl-pastel rim -->
+    <!-- Refined metallic hairline rim -->
     <linearGradient id="location-border" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#fcd34d" stop-opacity="0.52" />
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.54" />
       <stop offset="35%" stop-color="#ffffff" stop-opacity="0.14" />
       <stop offset="75%" stop-color="#ffffff" stop-opacity="0.06" />
-      <stop offset="100%" stop-color="#fef3c7" stop-opacity="0.34" />
+      <stop offset="100%" stop-color="#fde68a" stop-opacity="0.32" />
     </linearGradient>
 
-    <!-- Soft ambient aurora wash -->
+    <!-- Dual subtle aurora glow -->
     <radialGradient id="location-aurora-l" cx="12%" cy="20%" r="55%">
-      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.16" />
+      <stop offset="0%" stop-color="#d97706" stop-opacity="0.17" />
+      <stop offset="100%" stop-color="#d97706" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="location-aurora-r" cx="86%" cy="75%" r="48%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.12" />
       <stop offset="100%" stop-color="#f59e0b" stop-opacity="0" />
     </radialGradient>
 
-    <radialGradient id="location-aurora-r" cx="88%" cy="80%" r="48%">
-      <stop offset="0%" stop-color="#fcd34d" stop-opacity="0.12" />
-      <stop offset="100%" stop-color="#fcd34d" stop-opacity="0" />
-    </radialGradient>
-
-    <!-- Subtle silk shimmer -->
+    <!-- Slow metallic sheen -->
     <linearGradient id="location-shimmer" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
-      <stop offset="50%" stop-color="#fef3c7" stop-opacity="0.065" />
+      <stop offset="50%" stop-color="#fde68a" stop-opacity="0.065" />
       <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
     </linearGradient>
 
-    <!-- Hairline accent rule -->
+    <!-- Hairline gradient rule -->
     <linearGradient id="location-rule" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#fcd34d" stop-opacity="0.65" />
-      <stop offset="100%" stop-color="#fcd34d" stop-opacity="0" />
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0" />
     </linearGradient>
 
     <clipPath id="location-clip">
-      <rect x="1" y="1" width="380" height="74" rx="13" />
+      <rect x="1" y="1" width="380" height="74" rx="11" />
     </clipPath>
   </defs>
 
-  <!-- Main luxury editorial card -->
-  <rect x="0.75" y="0.75" width="380.5" height="74.5" rx="14" fill="url(#location-bg)" stroke="url(#location-border)" stroke-width="1" />
+  <!-- Main luxury card -->
+  <rect x="0.75" y="0.75" width="380.5" height="74.5" rx="12" fill="url(#location-bg)" stroke="url(#location-border)" stroke-width="1" />
 
   <!-- Clipped atmospheric layer -->
   <g clip-path="url(#location-clip)">
-    <!-- Dual soft aurora washes -->
     <rect x="0" y="0" width="382" height="76" fill="url(#location-aurora-l)" />
     <rect x="0" y="0" width="382" height="76" fill="url(#location-aurora-r)" />
 
-    <!-- Top specular glass hairline -->
-    <line x1="14" y1="1.35" x2="368" y2="1.35" stroke="#ffffff" stroke-opacity="0.1" stroke-width="1" />
+    <!-- Top specular glass edge -->
+    <line x1="12" y1="1.35" x2="370" y2="1.35" stroke="#ffffff" stroke-opacity="0.1" stroke-width="1" />
 
-    <!-- Rotating celestial anime emblem on right -->
-    <g transform="translate(324, 40.0)">
+    <!-- Rotating anime / game crest on right -->
+    <g transform="translate(324, 38.0)">
       
-          <!-- Fine-line celestial compass -->
-          <circle cx="0" cy="0" r="24" fill="none" stroke="#fcd34d" stroke-width="0.7" stroke-dasharray="2 4" opacity="0.36">
+          <!-- Sovereign Tactical Compass Blade -->
+          <circle cx="0" cy="0" r="24" fill="none" stroke="#f59e0b" stroke-width="0.75" stroke-dasharray="6 4 1.5 4" opacity="0.36">
             <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="40s" repeatCount="indefinite" />
           </circle>
-          <path d="M0 -13 L2.2 -2.2 L13 0 L2.2 2.2 L0 13 L-2.2 2.2 L-13 0 L-2.2 -2.2 Z" fill="#fcd34d" opacity="0.22" />
-          <circle cx="0" cy="0" r="3" fill="none" stroke="#fcd34d" stroke-width="0.9" opacity="0.4" />
+          <circle cx="0" cy="0" r="15" fill="none" stroke="#f59e0b" stroke-width="0.65" opacity="0.22" />
+          <g fill="#fbbf24" opacity="0.28">
+            <polygon points="0,-16 2.5,-2.5 16,0 2.5,2.5 0,16 -2.5,2.5 -16,0 -2.5,-2.5" />
+            <polygon points="0,-9 1.6,-1.6 9,0 1.6,1.6 0,9 -1.6,1.6 -9,0 -1.6,-1.6" transform="rotate(45)" opacity="0.6" />
+          </g>
+          <circle cx="0" cy="0" r="2.2" fill="#fef3c7" opacity="0.55" />
         
     </g>
 
@@ -74,46 +77,44 @@
     </rect>
   </g>
 
-  <!-- Subtle left vertical accent bar -->
-  <rect x="16" y="21" width="2.2" height="34" rx="1.1" fill="#fcd34d" opacity="0.78" />
+  <!-- Crisp left accent pillar -->
+  <rect x="16" y="21" width="2.4" height="34" rx="1.2" fill="#f59e0b" opacity="0.85" />
 
-  <!-- Clean floating luminous icon (no clunky box) -->
-  <circle cx="44" cy="38.0" r="18" fill="#fcd34d" opacity="0.09" />
-  <circle cx="44" cy="38.0" r="18" fill="none" stroke="#fcd34d" stroke-opacity="0.28" stroke-width="0.85" />
+  <!-- Floating circular emblem icon -->
+  <circle cx="44" cy="38.0" r="18" fill="#f59e0b" opacity="0.09" />
+  <circle cx="44" cy="38.0" r="18" fill="none" stroke="#f59e0b" stroke-opacity="0.3" stroke-width="0.9" />
   <g transform="translate(33.5, 27.5) scale(0.88)">
     
-          <!-- Fine-line Location Pin -->
+          <!-- Crisp Location Pin -->
           <path d="M12 2.4 C8.0 2.4 4.9 5.5 4.9 9.5 C4.9 14.7 12 21.5 12 21.5 C12 21.5 19.1 14.7 19.1 9.5 C19.1 5.5 16.0 2.4 12 2.4 Z" fill="none" stroke="#fef3c7" stroke-width="1.65" stroke-linejoin="round" />
-          <circle cx="12" cy="9.4" r="2.4" fill="#fcd34d" />
+          <circle cx="12" cy="9.4" r="2.4" fill="#fbbf24" />
         
   </g>
 
-  <!-- Editorial top label: index + EN + JP -->
-  <text x="76" y="29" font-family="'Segoe UI','SF Pro Display','Yu Gothic UI','Hiragino Sans','PingFang SC',sans-serif" font-size="9.6" font-weight="600" letter-spacing="1.8">
-    <tspan fill="#fcd34d" opacity="0.85">04</tspan>
-    <tspan fill="#64748b" opacity="0.75">  /  </tspan>
-    <tspan fill="#fef3c7" opacity="0.82">LOCATION</tspan>
-    <tspan fill="#94a3b8" opacity="0.52" font-size="8.8" letter-spacing="1.0">  ·  所在地</tspan>
+  <!-- Clean English-only editorial header -->
+  <text x="76" y="29" font-family="'Segoe UI','SF Pro Display','Inter',-apple-system,sans-serif" font-size="9.6" font-weight="700" letter-spacing="1.7">
+    <tspan fill="#f59e0b" opacity="0.9">04</tspan>
+    <tspan fill="#475569" opacity="0.8">  /  </tspan>
+    <tspan fill="#fde68a" opacity="0.86">LOCATION</tspan>
+    <tspan fill="#64748b" opacity="0.72" font-size="8.4" font-weight="600" letter-spacing="1.2">  ·  BASE NODE</tspan>
   </text>
 
-  <!-- Subtle gradient underline under editorial label -->
-  <line x1="76" y1="35" x2="188" y2="35" stroke="url(#location-rule)" stroke-width="0.75" opacity="0.5" />
+  <!-- Subtle gradient rule -->
+  <line x1="76" y1="35" x2="196" y2="35" stroke="url(#location-rule)" stroke-width="0.75" opacity="0.52" />
 
-  <!-- Large, crisp, generous main value -->
-  <text x="76" y="55" fill="#f8fafc" font-family="'Segoe UI','SF Pro Display','Hiragino Sans','PingFang SC',sans-serif" font-size="16" font-weight="600" letter-spacing="0.25">Hefei, China</text>
+  <!-- Large, crisp primary value -->
+  <text x="76" y="55" fill="#f8fafc" font-family="'Segoe UI','SF Pro Display','Inter',-apple-system,sans-serif" font-size="16" font-weight="600" letter-spacing="0.2">Hefei, China</text>
 
-  <!-- Twinkling delicate 4-point star accent -->
-  <g transform="translate(364, 16)">
-    <path d="M0 -4 Q0.5 -0.5 4 0 Q0.5 0.5 0 4 Q-0.5 0.5 -4 0 Q-0.5 -0.5 0 -4 Z" fill="#fef3c7">
-      <animate attributeName="opacity" values="0.85;0.18;0.85" dur="3.6s" begin="3.3s" repeatCount="indefinite" />
-    </path>
-  </g>
+  <!-- Crisp geometric corner diamond tick -->
+  <polygon points="364,12 366.8,14.8 364,17.6 361.2,14.8" fill="#f59e0b" opacity="0.55">
+    <animate attributeName="opacity" values="0.75;0.2;0.75" dur="3.8s" begin="3.3s" repeatCount="indefinite" />
+  </polygon>
   
-  <g transform="translate(357, 38.0)">
-    <circle cx="0" cy="0" r="2.4" fill="#fcd34d" opacity="0.25">
-      <animate attributeName="r" values="2.4;6.5;2.4" dur="3.6s" repeatCount="indefinite" />
-      <animate attributeName="opacity" values="0.4;0;0.4" dur="3.6s" repeatCount="indefinite" />
+  <g transform="translate(359, 38.0)">
+    <circle cx="0" cy="0" r="2.3" fill="#f59e0b" opacity="0.26">
+      <animate attributeName="r" values="2.3;6.2;2.3" dur="3.4s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.42;0;0.42" dur="3.4s" repeatCount="indefinite" />
     </circle>
-    <circle cx="0" cy="0" r="2.2" fill="#fcd34d" opacity="0.85" />
+    <circle cx="0" cy="0" r="2.1" fill="#f59e0b" opacity="0.9" />
   </g>
 </svg>

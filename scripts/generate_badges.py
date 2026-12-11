@@ -11,105 +11,124 @@ BADGES = [
         "filename": "github.svg",
         "index": "01",
         "en_tag": "GITHUB",
-        "jp_tag": "コード",
+        "sub_tag": "OPEN SOURCE",
         "value": "@wzsccy",
-        "accent": "#6ee7b7",
-        "accent_soft": "#d1fae5",
-        "glow_rgb": "#34d399",
+        "accent": "#34d399",
+        "accent_soft": "#a7f3d0",
+        "glow_rgb": "#10b981",
         "delay": "0.0s",
         "arrow": True,
         "icon": """
           <!-- Crisp GitHub Octocat -->
-          <path d="M12 2.2C6.48 2.2 2 6.68 2 12.2c0 4.42 2.87 8.17 6.84 9.5.5.09.68-.22.68-.48 0-.24-.01-.87-.01-1.7-2.78.6-3.37-1.34-3.37-1.34-.45-1.15-1.11-1.46-1.11-1.46-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.56 9.56 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85 0 1.34-.01 2.42-.01 2.75 0 .27.18.58.69.48A10.01 10.01 0 0 0 22 12.2c0-5.52-4.48-10-10-10z" fill="#e2f8ef" />
+          <path d="M12 2.2C6.48 2.2 2 6.68 2 12.2c0 4.42 2.87 8.17 6.84 9.5.5.09.68-.22.68-.48 0-.24-.01-.87-.01-1.7-2.78.6-3.37-1.34-3.37-1.34-.45-1.15-1.11-1.46-1.11-1.46-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.56 9.56 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85 0 1.34-.01 2.42-.01 2.75 0 .27.18.58.69.48A10.01 10.01 0 0 0 22 12.2c0-5.52-4.48-10-10-10z" fill="#d1fae5" />
         """,
         "emblem": """
-          <!-- Fine-line celestial astrolabe & 4-point star -->
-          <circle cx="0" cy="0" r="24" fill="none" stroke="#6ee7b7" stroke-width="0.7" stroke-dasharray="3 4" opacity="0.38">
-            <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="36s" repeatCount="indefinite" />
-          </circle>
-          <circle cx="0" cy="0" r="16" fill="none" stroke="#6ee7b7" stroke-width="0.6" opacity="0.22" />
-          <path d="M0 -11 Q1.2 -1.2 11 0 Q1.2 1.2 0 11 Q-1.2 1.2 -11 0 Q-1.2 -1.2 0 -11 Z" fill="#6ee7b7" opacity="0.22" />
+          <!-- Hexagonal Cyber-Rune Core -->
+          <g opacity="0.38">
+            <polygon points="0,-24 20.8,-12 20.8,12 0,24 -20.8,12 -20.8,-12" fill="none" stroke="#34d399" stroke-width="0.9">
+              <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="38s" repeatCount="indefinite" />
+            </polygon>
+            <polygon points="0,-16 13.8,-8 13.8,8 0,16 -13.8,8 -13.8,-8" fill="none" stroke="#34d399" stroke-width="0.7" stroke-dasharray="4 3">
+              <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="28s" repeatCount="indefinite" />
+            </polygon>
+          </g>
+          <!-- Inner sharp crystal diamond -->
+          <polygon points="0,-9 6,0 0,9 -6,0" fill="#34d399" opacity="0.28" />
+          <polygon points="0,-5 3.2,0 0,5 -3.2,0" fill="none" stroke="#a7f3d0" stroke-width="0.8" opacity="0.5" />
         """,
     },
     {
         "filename": "email.svg",
         "index": "02",
         "en_tag": "CONTACT",
-        "jp_tag": "メール",
+        "sub_tag": "DIRECT MAIL",
         "value": "scm25253@gmail.com",
-        "accent": "#f9a8d4",
-        "accent_soft": "#fce7f3",
-        "glow_rgb": "#f472b6",
+        "accent": "#38bdf8",
+        "accent_soft": "#bae6fd",
+        "glow_rgb": "#0284c7",
         "delay": "1.1s",
         "arrow": True,
         "icon": """
-          <!-- Fine-line Envelope -->
-          <rect x="2.2" y="4.5" width="19.6" height="15" rx="2.6" fill="none" stroke="#fce7f3" stroke-width="1.65" />
-          <path d="M3.6 6.8 L12 13.2 L20.4 6.8" fill="none" stroke="#fce7f3" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" />
+          <!-- Crisp Mail Envelope -->
+          <rect x="2.2" y="4.5" width="19.6" height="15" rx="2.4" fill="none" stroke="#e0f2fe" stroke-width="1.65" />
+          <path d="M3.6 6.8 L12 13.2 L20.4 6.8" fill="none" stroke="#e0f2fe" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" />
         """,
         "emblem": """
-          <!-- Fine-line celestial sakura ring -->
-          <circle cx="0" cy="0" r="24" fill="none" stroke="#f9a8d4" stroke-width="0.7" stroke-dasharray="2 5" opacity="0.38">
-            <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="38s" repeatCount="indefinite" />
+          <!-- Angular 4-Blade Storm Shuriken Crest -->
+          <circle cx="0" cy="0" r="24" fill="none" stroke="#38bdf8" stroke-width="0.75" stroke-dasharray="10 6" opacity="0.34">
+            <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="32s" repeatCount="indefinite" />
           </circle>
-          <circle cx="0" cy="0" r="15" fill="none" stroke="#f9a8d4" stroke-width="0.6" opacity="0.22" />
-          <g fill="#f9a8d4" opacity="0.24">
-            <path d="M0 -10 C2.6 -7 3.2 -3.5 0 -1.2 C-3.2 -3.5 -2.6 -7 0 -10 Z" />
-            <path d="M0 -10 C2.6 -7 3.2 -3.5 0 -1.2 C-3.2 -3.5 -2.6 -7 0 -10 Z" transform="rotate(72)" />
-            <path d="M0 -10 C2.6 -7 3.2 -3.5 0 -1.2 C-3.2 -3.5 -2.6 -7 0 -10 Z" transform="rotate(144)" />
-            <path d="M0 -10 C2.6 -7 3.2 -3.5 0 -1.2 C-3.2 -3.5 -2.6 -7 0 -10 Z" transform="rotate(216)" />
-            <path d="M0 -10 C2.6 -7 3.2 -3.5 0 -1.2 C-3.2 -3.5 -2.6 -7 0 -10 Z" transform="rotate(288)" />
+          <g fill="#38bdf8" opacity="0.26">
+            <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="24s" repeatCount="indefinite" />
+            <path d="M0 -17 L4.5 -4.5 L0 -1.5 L-2.2 -7 Z" />
+            <path d="M0 -17 L4.5 -4.5 L0 -1.5 L-2.2 -7 Z" transform="rotate(90)" />
+            <path d="M0 -17 L4.5 -4.5 L0 -1.5 L-2.2 -7 Z" transform="rotate(180)" />
+            <path d="M0 -17 L4.5 -4.5 L0 -1.5 L-2.2 -7 Z" transform="rotate(270)" />
           </g>
+          <circle cx="0" cy="0" r="3.4" fill="none" stroke="#bae6fd" stroke-width="1" opacity="0.52" />
         """,
     },
     {
         "filename": "portfolio.svg",
         "index": "03",
         "en_tag": "PORTFOLIO",
-        "jp_tag": "作品集",
+        "sub_tag": "WORKS &amp; LAB",
         "value": "Personal Web",
-        "accent": "#a5b4fc",
-        "accent_soft": "#e0e7ff",
-        "glow_rgb": "#818cf8",
+        "accent": "#818cf8",
+        "accent_soft": "#c7d2fe",
+        "glow_rgb": "#6366f1",
         "delay": "2.2s",
         "arrow": True,
         "icon": """
-          <!-- Fine-line Globe -->
+          <!-- Crisp Globe -->
           <circle cx="12" cy="12" r="9.2" fill="none" stroke="#e0e7ff" stroke-width="1.6" />
           <ellipse cx="12" cy="12" rx="4.2" ry="9.2" fill="none" stroke="#e0e7ff" stroke-width="1.3" />
           <path d="M3.2 9 H20.8 M3.2 15 H20.8" stroke="#e0e7ff" stroke-width="1.2" />
         """,
         "emblem": """
-          <!-- Fine-line crescent moon & orbital ring -->
-          <circle cx="0" cy="0" r="24" fill="none" stroke="#a5b4fc" stroke-width="0.7" stroke-dasharray="4 4" opacity="0.38">
-            <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="42s" repeatCount="indefinite" />
-          </circle>
-          <path d="M4 -9.5 A10 10 0 1 0 10.5 6.5 A7.8 7.8 0 1 1 4 -9.5 Z" fill="#a5b4fc" opacity="0.26" />
+          <!-- Arcane Rune Blade & Diamond Halo (RPG / Game Dev Motif) -->
+          <g opacity="0.34">
+            <rect x="-15.5" y="-15.5" width="31" height="31" fill="none" stroke="#818cf8" stroke-width="0.8" transform="rotate(45)">
+              <animateTransform attributeName="transform" type="rotate" from="45" to="405" dur="42s" repeatCount="indefinite" />
+            </rect>
+            <circle cx="0" cy="0" r="24" fill="none" stroke="#818cf8" stroke-width="0.65" stroke-dasharray="3 5" />
+          </g>
+          <!-- Stylized vertical rune sword -->
+          <g fill="#a5b4fc" opacity="0.34">
+            <polygon points="0,-18 2.6,-9 2,5 0,7 -2,5 -2.6,-9" />
+            <rect x="-7" y="4.5" width="14" height="2.2" rx="1" />
+            <rect x="-1.3" y="6.7" width="2.6" height="7" rx="0.8" />
+            <polygon points="0,16 2.5,13.5 0,11 -2.5,13.5" />
+          </g>
         """,
     },
     {
         "filename": "location.svg",
         "index": "04",
         "en_tag": "LOCATION",
-        "jp_tag": "所在地",
+        "sub_tag": "BASE NODE",
         "value": "Hefei, China",
-        "accent": "#fcd34d",
-        "accent_soft": "#fef3c7",
-        "glow_rgb": "#f59e0b",
+        "accent": "#f59e0b",
+        "accent_soft": "#fde68a",
+        "glow_rgb": "#d97706",
         "delay": "3.3s",
         "arrow": False,
         "icon": """
-          <!-- Fine-line Location Pin -->
+          <!-- Crisp Location Pin -->
           <path d="M12 2.4 C8.0 2.4 4.9 5.5 4.9 9.5 C4.9 14.7 12 21.5 12 21.5 C12 21.5 19.1 14.7 19.1 9.5 C19.1 5.5 16.0 2.4 12 2.4 Z" fill="none" stroke="#fef3c7" stroke-width="1.65" stroke-linejoin="round" />
-          <circle cx="12" cy="9.4" r="2.4" fill="#fcd34d" />
+          <circle cx="12" cy="9.4" r="2.4" fill="#fbbf24" />
         """,
         "emblem": """
-          <!-- Fine-line celestial compass -->
-          <circle cx="0" cy="0" r="24" fill="none" stroke="#fcd34d" stroke-width="0.7" stroke-dasharray="2 4" opacity="0.36">
+          <!-- Sovereign Tactical Compass Blade -->
+          <circle cx="0" cy="0" r="24" fill="none" stroke="#f59e0b" stroke-width="0.75" stroke-dasharray="6 4 1.5 4" opacity="0.36">
             <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="40s" repeatCount="indefinite" />
           </circle>
-          <path d="M0 -13 L2.2 -2.2 L13 0 L2.2 2.2 L0 13 L-2.2 2.2 L-13 0 L-2.2 -2.2 Z" fill="#fcd34d" opacity="0.22" />
-          <circle cx="0" cy="0" r="3" fill="none" stroke="#fcd34d" stroke-width="0.9" opacity="0.4" />
+          <circle cx="0" cy="0" r="15" fill="none" stroke="#f59e0b" stroke-width="0.65" opacity="0.22" />
+          <g fill="#fbbf24" opacity="0.28">
+            <polygon points="0,-16 2.5,-2.5 16,0 2.5,2.5 0,16 -2.5,2.5 -16,0 -2.5,-2.5" />
+            <polygon points="0,-9 1.6,-1.6 9,0 1.6,1.6 0,9 -1.6,1.6 -9,0 -1.6,-1.6" transform="rotate(45)" opacity="0.6" />
+          </g>
+          <circle cx="0" cy="0" r="2.2" fill="#fef3c7" opacity="0.55" />
         """,
     },
 ]
@@ -118,11 +137,11 @@ BADGES = [
 def render_badge(cfg: dict) -> str:
     w = CARD_W
     h = CARD_H
-    r = 14
+    r = 12
     uid = cfg["filename"].replace(".svg", "")
     idx = cfg["index"]
     en_tag = cfg["en_tag"]
-    jp_tag = cfg["jp_tag"]
+    sub_tag = cfg["sub_tag"]
     value = cfg["value"]
     accent = cfg["accent"]
     accent_soft = cfg["accent_soft"]
@@ -131,21 +150,20 @@ def render_badge(cfg: dict) -> str:
     icon_svg = cfg["icon"]
     emblem_svg = cfg["emblem"]
 
-    # Right side indicator: sleek arrow for clickable links, subtle star-dot for location
     if cfg["arrow"]:
         right_indicator = f'''
-  <g transform="translate({w - 30}, {h/2 - 5})" stroke="{accent_soft}" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.65">
+  <g transform="translate({w - 28}, {h/2 - 5})" stroke="{accent_soft}" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.68">
     <path d="M1 9 L9 1" />
     <path d="M3.2 1 H9 V6.8" />
   </g>'''
     else:
         right_indicator = f'''
-  <g transform="translate({w - 25}, {h/2})">
-    <circle cx="0" cy="0" r="2.4" fill="{accent}" opacity="0.25">
-      <animate attributeName="r" values="2.4;6.5;2.4" dur="3.6s" repeatCount="indefinite" />
-      <animate attributeName="opacity" values="0.4;0;0.4" dur="3.6s" repeatCount="indefinite" />
+  <g transform="translate({w - 23}, {h/2})">
+    <circle cx="0" cy="0" r="2.3" fill="{accent}" opacity="0.26">
+      <animate attributeName="r" values="2.3;6.2;2.3" dur="3.4s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.42;0;0.42" dur="3.4s" repeatCount="indefinite" />
     </circle>
-    <circle cx="0" cy="0" r="2.2" fill="{accent}" opacity="0.85" />
+    <circle cx="0" cy="0" r="2.1" fill="{accent}" opacity="0.9" />
   </g>'''
 
     sheen_from = -110
@@ -153,40 +171,40 @@ def render_badge(cfg: dict) -> str:
 
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="{en_tag} {value}">
   <defs>
-    <!-- Deep midnight silk velvet background -->
+    <!-- Deep obsidian-midnight velvet fill -->
     <linearGradient id="{uid}-bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#141824" />
-      <stop offset="55%" stop-color="#0f131d" />
-      <stop offset="100%" stop-color="#0c1018" />
+      <stop offset="0%" stop-color="#131822" />
+      <stop offset="55%" stop-color="#0e121b" />
+      <stop offset="100%" stop-color="#0b0e15" />
     </linearGradient>
 
-    <!-- Luxury metallic pearl-pastel rim -->
+    <!-- Refined metallic hairline rim -->
     <linearGradient id="{uid}-border" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="{accent}" stop-opacity="0.52" />
+      <stop offset="0%" stop-color="{accent}" stop-opacity="0.54" />
       <stop offset="35%" stop-color="#ffffff" stop-opacity="0.14" />
       <stop offset="75%" stop-color="#ffffff" stop-opacity="0.06" />
-      <stop offset="100%" stop-color="{accent_soft}" stop-opacity="0.34" />
+      <stop offset="100%" stop-color="{accent_soft}" stop-opacity="0.32" />
     </linearGradient>
 
-    <!-- Soft ambient aurora wash -->
+    <!-- Dual subtle aurora glow -->
     <radialGradient id="{uid}-aurora-l" cx="12%" cy="20%" r="55%">
-      <stop offset="0%" stop-color="{glow_rgb}" stop-opacity="0.16" />
+      <stop offset="0%" stop-color="{glow_rgb}" stop-opacity="0.17" />
       <stop offset="100%" stop-color="{glow_rgb}" stop-opacity="0" />
     </radialGradient>
 
-    <radialGradient id="{uid}-aurora-r" cx="88%" cy="80%" r="48%">
+    <radialGradient id="{uid}-aurora-r" cx="86%" cy="75%" r="48%">
       <stop offset="0%" stop-color="{accent}" stop-opacity="0.12" />
       <stop offset="100%" stop-color="{accent}" stop-opacity="0" />
     </radialGradient>
 
-    <!-- Subtle silk shimmer -->
+    <!-- Slow metallic sheen -->
     <linearGradient id="{uid}-shimmer" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
       <stop offset="50%" stop-color="{accent_soft}" stop-opacity="0.065" />
       <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
     </linearGradient>
 
-    <!-- Hairline accent rule -->
+    <!-- Hairline gradient rule -->
     <linearGradient id="{uid}-rule" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="{accent}" stop-opacity="0.65" />
       <stop offset="100%" stop-color="{accent}" stop-opacity="0" />
@@ -197,20 +215,19 @@ def render_badge(cfg: dict) -> str:
     </clipPath>
   </defs>
 
-  <!-- Main luxury editorial card -->
+  <!-- Main luxury card -->
   <rect x="0.75" y="0.75" width="{w-1.5}" height="{h-1.5}" rx="{r}" fill="url(#{uid}-bg)" stroke="url(#{uid}-border)" stroke-width="1" />
 
   <!-- Clipped atmospheric layer -->
   <g clip-path="url(#{uid}-clip)">
-    <!-- Dual soft aurora washes -->
     <rect x="0" y="0" width="{w}" height="{h}" fill="url(#{uid}-aurora-l)" />
     <rect x="0" y="0" width="{w}" height="{h}" fill="url(#{uid}-aurora-r)" />
 
-    <!-- Top specular glass hairline -->
+    <!-- Top specular glass edge -->
     <line x1="{r}" y1="1.35" x2="{w - r}" y2="1.35" stroke="#ffffff" stroke-opacity="0.1" stroke-width="1" />
 
-    <!-- Rotating celestial anime emblem on right -->
-    <g transform="translate({w - 58}, {h/2 + 2})">
+    <!-- Rotating anime / game crest on right -->
+    <g transform="translate({w - 58}, {h/2})">
       {emblem_svg}
     </g>
 
@@ -220,36 +237,34 @@ def render_badge(cfg: dict) -> str:
     </rect>
   </g>
 
-  <!-- Subtle left vertical accent bar -->
-  <rect x="16" y="21" width="2.2" height="34" rx="1.1" fill="{accent}" opacity="0.78" />
+  <!-- Crisp left accent pillar -->
+  <rect x="16" y="21" width="2.4" height="34" rx="1.2" fill="{accent}" opacity="0.85" />
 
-  <!-- Clean floating luminous icon (no clunky box) -->
+  <!-- Floating circular emblem icon -->
   <circle cx="44" cy="{h/2}" r="18" fill="{accent}" opacity="0.09" />
-  <circle cx="44" cy="{h/2}" r="18" fill="none" stroke="{accent}" stroke-opacity="0.28" stroke-width="0.85" />
+  <circle cx="44" cy="{h/2}" r="18" fill="none" stroke="{accent}" stroke-opacity="0.3" stroke-width="0.9" />
   <g transform="translate(33.5, 27.5) scale(0.88)">
     {icon_svg}
   </g>
 
-  <!-- Editorial top label: index + EN + JP -->
-  <text x="76" y="29" font-family="'Segoe UI','SF Pro Display','Yu Gothic UI','Hiragino Sans','PingFang SC',sans-serif" font-size="9.6" font-weight="600" letter-spacing="1.8">
-    <tspan fill="{accent}" opacity="0.85">{idx}</tspan>
-    <tspan fill="#64748b" opacity="0.75">  /  </tspan>
-    <tspan fill="{accent_soft}" opacity="0.82">{en_tag}</tspan>
-    <tspan fill="#94a3b8" opacity="0.52" font-size="8.8" letter-spacing="1.0">  ·  {jp_tag}</tspan>
+  <!-- Clean English-only editorial header -->
+  <text x="76" y="29" font-family="'Segoe UI','SF Pro Display','Inter',-apple-system,sans-serif" font-size="9.6" font-weight="700" letter-spacing="1.7">
+    <tspan fill="{accent}" opacity="0.9">{idx}</tspan>
+    <tspan fill="#475569" opacity="0.8">  /  </tspan>
+    <tspan fill="{accent_soft}" opacity="0.86">{en_tag}</tspan>
+    <tspan fill="#64748b" opacity="0.72" font-size="8.4" font-weight="600" letter-spacing="1.2">  ·  {sub_tag}</tspan>
   </text>
 
-  <!-- Subtle gradient underline under editorial label -->
-  <line x1="76" y1="35" x2="188" y2="35" stroke="url(#{uid}-rule)" stroke-width="0.75" opacity="0.5" />
+  <!-- Subtle gradient rule -->
+  <line x1="76" y1="35" x2="196" y2="35" stroke="url(#{uid}-rule)" stroke-width="0.75" opacity="0.52" />
 
-  <!-- Large, crisp, generous main value -->
-  <text x="76" y="55" fill="#f8fafc" font-family="'Segoe UI','SF Pro Display','Hiragino Sans','PingFang SC',sans-serif" font-size="16" font-weight="600" letter-spacing="0.25">{value}</text>
+  <!-- Large, crisp primary value -->
+  <text x="76" y="55" fill="#f8fafc" font-family="'Segoe UI','SF Pro Display','Inter',-apple-system,sans-serif" font-size="16" font-weight="600" letter-spacing="0.2">{value}</text>
 
-  <!-- Twinkling delicate 4-point star accent -->
-  <g transform="translate({w - 18}, 16)">
-    <path d="M0 -4 Q0.5 -0.5 4 0 Q0.5 0.5 0 4 Q-0.5 0.5 -4 0 Q-0.5 -0.5 0 -4 Z" fill="{accent_soft}">
-      <animate attributeName="opacity" values="0.85;0.18;0.85" dur="3.6s" begin="{delay}" repeatCount="indefinite" />
-    </path>
-  </g>
+  <!-- Crisp geometric corner diamond tick -->
+  <polygon points="{w-18},12 {w-15.2},14.8 {w-18},17.6 {w-20.8},14.8" fill="{accent}" opacity="0.55">
+    <animate attributeName="opacity" values="0.75;0.2;0.75" dur="3.8s" begin="{delay}" repeatCount="indefinite" />
+  </polygon>
   {right_indicator}
 </svg>
 '''
