@@ -1,90 +1,119 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="176" height="50" viewBox="0 0 176 50" role="img" aria-label="LOCATION Hefei, China">
+<svg xmlns="http://www.w3.org/2000/svg" width="382" height="76" viewBox="0 0 382 76" role="img" aria-label="LOCATION Hefei, China">
   <defs>
-    <!-- Obsidian glass surface -->
-    <linearGradient id="location-bg" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#131920" />
-      <stop offset="100%" stop-color="#0b0f14" />
+    <!-- Deep midnight silk velvet background -->
+    <linearGradient id="location-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141824" />
+      <stop offset="55%" stop-color="#0f131d" />
+      <stop offset="100%" stop-color="#0c1018" />
     </linearGradient>
 
-    <!-- Subtle metallic hairline border -->
-    <linearGradient id="location-border" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#30363d" stop-opacity="0.95" />
-      <stop offset="100%" stop-color="#1c2128" stop-opacity="0.95" />
+    <!-- Luxury metallic pearl-pastel rim -->
+    <linearGradient id="location-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fcd34d" stop-opacity="0.52" />
+      <stop offset="35%" stop-color="#ffffff" stop-opacity="0.14" />
+      <stop offset="75%" stop-color="#ffffff" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#fef3c7" stop-opacity="0.34" />
     </linearGradient>
 
-    <!-- Top-edge gliding phosphor pulse -->
-    <linearGradient id="location-edge-beam" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#4ade80" stop-opacity="0" />
-      <stop offset="50%" stop-color="#4ade80" stop-opacity="0.72" />
-      <stop offset="100%" stop-color="#4ade80" stop-opacity="0" />
-    </linearGradient>
+    <!-- Soft ambient aurora wash -->
+    <radialGradient id="location-aurora-l" cx="12%" cy="20%" r="55%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0" />
+    </radialGradient>
 
-    <!-- Whisper-soft glass sheen -->
-    <linearGradient id="location-sheen" x1="0%" y1="0%" x2="100%" y2="0%">
+    <radialGradient id="location-aurora-r" cx="88%" cy="80%" r="48%">
+      <stop offset="0%" stop-color="#fcd34d" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#fcd34d" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Subtle silk shimmer -->
+    <linearGradient id="location-shimmer" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
-      <stop offset="50%" stop-color="#86efac" stop-opacity="0.055" />
+      <stop offset="50%" stop-color="#fef3c7" stop-opacity="0.065" />
       <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
     </linearGradient>
 
-    <!-- Subtle icon bay recessed tint -->
-    <linearGradient id="location-icon-bg" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#171e26" />
-      <stop offset="100%" stop-color="#0e1319" />
+    <!-- Hairline accent rule -->
+    <linearGradient id="location-rule" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fcd34d" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#fcd34d" stop-opacity="0" />
     </linearGradient>
 
-    <!-- Ultra-faint CRT micro-scanlines -->
-    <pattern id="location-scan" width="4" height="3" patternUnits="userSpaceOnUse">
-      <line x1="0" y1="0" x2="4" y2="0" stroke="#000000" stroke-width="1" stroke-opacity="0.14" />
-    </pattern>
-
     <clipPath id="location-clip">
-      <rect x="1" y="1" width="174" height="48" rx="8.5" />
+      <rect x="1" y="1" width="380" height="74" rx="13" />
     </clipPath>
   </defs>
 
-  <!-- Main obsidian glass card -->
-  <rect x="0.75" y="0.75" width="174.5" height="48.5" rx="9" fill="url(#location-bg)" stroke="url(#location-border)" stroke-width="1" />
+  <!-- Main luxury editorial card -->
+  <rect x="0.75" y="0.75" width="380.5" height="74.5" rx="14" fill="url(#location-bg)" stroke="url(#location-border)" stroke-width="1" />
 
-  <!-- Clipped interior details -->
+  <!-- Clipped atmospheric layer -->
   <g clip-path="url(#location-clip)">
-    <!-- Subtle scanline texture -->
-    <rect x="0" y="0" width="176" height="50" fill="url(#location-scan)" />
+    <!-- Dual soft aurora washes -->
+    <rect x="0" y="0" width="382" height="76" fill="url(#location-aurora-l)" />
+    <rect x="0" y="0" width="382" height="76" fill="url(#location-aurora-r)" />
 
-    <!-- Top inner specular hairline -->
-    <line x1="9" y1="1.25" x2="167" y2="1.25" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1" />
+    <!-- Top specular glass hairline -->
+    <line x1="14" y1="1.35" x2="368" y2="1.35" stroke="#ffffff" stroke-opacity="0.1" stroke-width="1" />
 
-    <!-- Gliding phosphor light pulse along top edge -->
-    <rect x="-72" y="0.75" width="52" height="1.5" fill="url(#location-edge-beam)">
-      <animate attributeName="x" values="-72;196;196" keyTimes="0;0.34;1" dur="6.4s" begin="2.7s" repeatCount="indefinite" />
-    </rect>
+    <!-- Rotating celestial anime emblem on right -->
+    <g transform="translate(324, 40.0)">
+      
+          <!-- Fine-line celestial compass -->
+          <circle cx="0" cy="0" r="24" fill="none" stroke="#fcd34d" stroke-width="0.7" stroke-dasharray="2 4" opacity="0.36">
+            <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="40s" repeatCount="indefinite" />
+          </circle>
+          <path d="M0 -13 L2.2 -2.2 L13 0 L2.2 2.2 L0 13 L-2.2 2.2 L-13 0 L-2.2 -2.2 Z" fill="#fcd34d" opacity="0.22" />
+          <circle cx="0" cy="0" r="3" fill="none" stroke="#fcd34d" stroke-width="0.9" opacity="0.4" />
+        
+    </g>
 
-    <!-- Whisper-soft glass reflection sweep -->
-    <rect x="-70" y="-8" width="46" height="66" fill="url(#location-sheen)" transform="skewX(-20)">
-      <animate attributeName="x" values="-70;246;246" keyTimes="0;0.34;1" dur="6.4s" begin="2.7s" repeatCount="indefinite" />
+    <!-- Slow silk light shimmer -->
+    <rect x="-110" y="-14" width="90" height="104" fill="url(#location-shimmer)" transform="skewX(-22)">
+      <animate attributeName="x" values="-110;492;492" keyTimes="0;0.32;1" dur="7.6s" begin="3.3s" repeatCount="indefinite" />
     </rect>
   </g>
 
-  <!-- Left recessed icon bay -->
-  <rect x="10" y="9" width="32" height="32" rx="7" fill="url(#location-icon-bg)" stroke="#262c34" stroke-width="0.9" />
-  <g transform="translate(16.5, 15.5) scale(0.79)">
+  <!-- Subtle left vertical accent bar -->
+  <rect x="16" y="21" width="2.2" height="34" rx="1.1" fill="#fcd34d" opacity="0.78" />
+
+  <!-- Clean floating luminous icon (no clunky box) -->
+  <circle cx="44" cy="38.0" r="18" fill="#fcd34d" opacity="0.09" />
+  <circle cx="44" cy="38.0" r="18" fill="none" stroke="#fcd34d" stroke-opacity="0.28" stroke-width="0.85" />
+  <g transform="translate(33.5, 27.5) scale(0.88)">
     
-          <!-- Minimal Location Pin -->
-          <path d="M12 2.5 C8.0 2.5 5.0 5.5 5.0 9.4 C5.0 14.6 12 21.4 12 21.4 C12 21.4 19.0 14.6 19.0 9.4 C19.0 5.5 16.0 2.5 12 2.5 Z" fill="none" stroke="#d0d7de" stroke-width="1.7" stroke-linejoin="round" />
-          <circle cx="12" cy="9.4" r="2.3" fill="#4ade80" opacity="0.9" />
+          <!-- Fine-line Location Pin -->
+          <path d="M12 2.4 C8.0 2.4 4.9 5.5 4.9 9.5 C4.9 14.7 12 21.5 12 21.5 C12 21.5 19.1 14.7 19.1 9.5 C19.1 5.5 16.0 2.4 12 2.4 Z" fill="none" stroke="#fef3c7" stroke-width="1.65" stroke-linejoin="round" />
+          <circle cx="12" cy="9.4" r="2.4" fill="#fcd34d" />
         
   </g>
-  <!-- Subtle breathing status dot -->
-  <circle cx="164" cy="12" r="2.0" fill="#4ade80" opacity="0.22">
-    <animate attributeName="r" values="2.0;4.8;2.0" dur="3.6s" begin="1.8s" repeatCount="indefinite" />
-    <animate attributeName="opacity" values="0.32;0;0.32" dur="3.6s" begin="1.8s" repeatCount="indefinite" />
-  </circle>
-  <circle cx="164" cy="12" r="1.8" fill="#4ade80" opacity="0.82">
-    <animate attributeName="opacity" values="0.88;0.38;0.88" dur="3.6s" begin="1.8s" repeatCount="indefinite" />
-  </circle>
 
-  <!-- Muted terminal prompt + tag -->
-  <text x="52" y="20" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="8.8" font-weight="600" letter-spacing="1.2"><tspan fill="#4ade80" opacity="0.75">› </tspan><tspan fill="#7d8590">LOCATION</tspan></text>
+  <!-- Editorial top label: index + EN + JP -->
+  <text x="76" y="29" font-family="'Segoe UI','SF Pro Display','Yu Gothic UI','Hiragino Sans','PingFang SC',sans-serif" font-size="9.6" font-weight="600" letter-spacing="1.8">
+    <tspan fill="#fcd34d" opacity="0.85">04</tspan>
+    <tspan fill="#64748b" opacity="0.75">  /  </tspan>
+    <tspan fill="#fef3c7" opacity="0.82">LOCATION</tspan>
+    <tspan fill="#94a3b8" opacity="0.52" font-size="8.8" letter-spacing="1.0">  ·  所在地</tspan>
+  </text>
 
-  <!-- Crisp off-white value -->
-  <text x="52" y="36.5" fill="#e6edf3" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="12.6" font-weight="600" letter-spacing="0.1">Hefei, China</text>
+  <!-- Subtle gradient underline under editorial label -->
+  <line x1="76" y1="35" x2="188" y2="35" stroke="url(#location-rule)" stroke-width="0.75" opacity="0.5" />
+
+  <!-- Large, crisp, generous main value -->
+  <text x="76" y="55" fill="#f8fafc" font-family="'Segoe UI','SF Pro Display','Hiragino Sans','PingFang SC',sans-serif" font-size="16" font-weight="600" letter-spacing="0.25">Hefei, China</text>
+
+  <!-- Twinkling delicate 4-point star accent -->
+  <g transform="translate(364, 16)">
+    <path d="M0 -4 Q0.5 -0.5 4 0 Q0.5 0.5 0 4 Q-0.5 0.5 -4 0 Q-0.5 -0.5 0 -4 Z" fill="#fef3c7">
+      <animate attributeName="opacity" values="0.85;0.18;0.85" dur="3.6s" begin="3.3s" repeatCount="indefinite" />
+    </path>
+  </g>
+  
+  <g transform="translate(357, 38.0)">
+    <circle cx="0" cy="0" r="2.4" fill="#fcd34d" opacity="0.25">
+      <animate attributeName="r" values="2.4;6.5;2.4" dur="3.6s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.4;0;0.4" dur="3.6s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="0" cy="0" r="2.2" fill="#fcd34d" opacity="0.85" />
+  </g>
 </svg>

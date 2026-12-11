@@ -11,10 +11,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/wzsccy"><img src="./assets/badges/github.svg" alt="GitHub - @wzsccy" height="50" /></a>&nbsp;
-  <a href="mailto:scm25253@gmail.com"><img src="./assets/badges/email.svg" alt="Email - scm25253@gmail.com" height="50" /></a>&nbsp;
-  <a href="https://github.com/wzsccy/personal-web"><img src="./assets/badges/portfolio.svg" alt="Portfolio - Personal Web" height="50" /></a>&nbsp;
-  <img src="./assets/badges/location.svg" alt="Location - Hefei, China" height="50" />
+  <a href="https://github.com/wzsccy"><img src="./assets/badges/github.svg" alt="GitHub - @wzsccy" width="382" height="76" /></a>&nbsp;&nbsp;<a href="mailto:scm25253@gmail.com"><img src="./assets/badges/email.svg" alt="Contact - scm25253@gmail.com" width="382" height="76" /></a>
+  <br />
+  <a href="https://github.com/wzsccy/personal-web"><img src="./assets/badges/portfolio.svg" alt="Portfolio - Personal Web" width="382" height="76" /></a>&nbsp;&nbsp;<img src="./assets/badges/location.svg" alt="Location - Hefei, China" width="382" height="76" />
 </p>
 
 ---
